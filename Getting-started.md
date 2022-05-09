@@ -10,3 +10,8 @@ Here is the sub-section.
 ### Testing this
 1. Text one
 2. Text two
+### Table details
+|Sl No.|Item|Description|
+|-|-|-
+|1|Item One| Description test one|
+|2|Item Two|Description two|
